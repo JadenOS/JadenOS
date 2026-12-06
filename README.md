@@ -20,13 +20,9 @@ Welcome to my GitHub profile, dedicated to my passion for computer science.
 
 Personal technology lab focused on Linux infrastructure and system administration.
 
-### [Minetracker](https://github.com/jadenos/minetracker)
-
-A Python based program designed to track hours across all Minecraft vanilla and modded installations.
-
 ### [JA3](https://github.com/jadenos/ja3)
 
-A locally hosted AI assistant with an emphasis on hardware dependent performance.
+Locally hosted AI assistant with emphasis on hardware dependent performance.
 
 ## Languages & Other
 
