@@ -18,19 +18,17 @@ Welcome to my GitHub profile, dedicated to my passion for computer science.
 
 ### [ViceX](https://github.com/jadenos/vicex)
 
-Personal technology lab focused on Linux infrastructure and system administration.
+>Simulated enterprise environment focused on infrastructure and operational management.
 
 ### [JA3](https://github.com/jadenos/ja3)
 
-Locally hosted AI assistant with emphasis on hardware dependent performance.
+>Locally hosted AI assistant with emphasis on hardware dependent performance.
 
 ## Languages & Other
 
 - Python
-- Bash
-- SQL
-- C
 - HTML
+- JavaScript
 - CSS
 - Markdown
 
