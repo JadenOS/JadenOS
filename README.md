@@ -20,10 +20,6 @@ Welcome to my GitHub profile, dedicated to my passion for computer science.
 
 >Simulated enterprise environment focused on infrastructure and operational management.
 
-### [JA3](https://github.com/jadenos/ja3)
-
->Locally hosted AI assistant with emphasis on hardware dependent performance.
-
 ## Languages & Other
 
 - Python
